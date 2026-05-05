@@ -1,0 +1,17 @@
+.sar-form-panel {
+    background: white;
+    border-radius: var(--sar-radius);
+    box-shadow: var(--sar-shadow);
+    padding: 28px;
+}
+.sar-form-panel-titulo { font-size: 18px; font-weight: 700; color: var(--sar-primary); margin-bottom: 20px; }
+.sar-form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+.sar-form-acciones { display: flex; gap: 12px; justify-content: flex-end; margin-top: 8px; }
+.sar-btn-secundario {
+    padding: 10px 20px; background: var(--sar-gray-200);
+    color: var(--sar-gray-800); border: none;
+    border-radius: var(--sar-radius); font-size: 14px;
+    font-weight: 600; cursor: pointer;
+}
+.sar-campo { display: flex; flex-direction: column; margin-bottom: 0; }
+.sar-label { font-size: 14px; font-weight: 600; color: #333; margin-bottom: 4px; display: block; }

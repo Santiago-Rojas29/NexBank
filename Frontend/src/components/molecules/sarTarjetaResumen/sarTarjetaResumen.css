@@ -1,0 +1,14 @@
+.sar-tarjeta {
+    background: var(--sar-white);
+    border-radius: var(--sar-radius);
+    box-shadow: var(--sar-shadow);
+    padding: 20px 24px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    transition: transform 0.2s;
+}
+.sar-tarjeta:hover { transform: translateY(-2px); }
+.sar-tarjeta-icono { font-size: 32px; }
+.sar-tarjeta-titulo { font-size: 13px; color: var(--sar-gray-600); margin-bottom: 4px; }
+.sar-tarjeta-valor  { font-size: 22px; font-weight: 700; color: var(--sar-gray-800); }

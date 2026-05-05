@@ -1,0 +1,14 @@
+.sar-tabla-wrapper { overflow-x: auto; border-radius: var(--sar-radius); box-shadow: var(--sar-shadow); }
+.sar-tabla { width: 100%; border-collapse: collapse; background: var(--sar-white); }
+.sar-tabla thead tr { background: var(--sar-primary); }
+.sar-tabla thead th { color: white; padding: 13px 16px; text-align: left; font-size: 13px; font-weight: 600; white-space: nowrap; }
+.sar-tabla tbody tr { border-bottom: 1px solid var(--sar-gray-200); transition: background 0.15s; }
+.sar-tabla tbody tr:hover { background: var(--sar-gray-100); }
+.sar-tabla tbody td { padding: 12px 16px; font-size: 14px; color: var(--sar-gray-800); }
+.sar-tabla-acciones { display: flex; gap: 6px; align-items: center; }
+.sar-btn-accion { border: none; border-radius: 6px; padding: 5px 10px; cursor: pointer; font-size: 14px; transition: opacity 0.2s; }
+.sar-btn-accion:hover { opacity: 0.8; }
+.sar-btn-editar  { background: var(--sar-primary-light); }
+.sar-btn-eliminar { background: var(--sar-danger-light); }
+.sar-btn-extra   { background: var(--sar-success-light); color: var(--sar-success); font-size: 12px; font-weight: 600; }
+.sar-tabla-vacia { text-align: center; color: var(--sar-gray-600); padding: 40px; background: white; border-radius: var(--sar-radius); }

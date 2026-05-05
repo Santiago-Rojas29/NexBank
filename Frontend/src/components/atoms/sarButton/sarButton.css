@@ -1,0 +1,19 @@
+.sar-button {
+    padding: 10px 20px;
+    background-color: #1a73e8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background-color 0.2s;
+}
+.sar-button:hover {
+    background-color: #1558b0;
+}
+.sar-button--deshabilitado {
+    background-color: #aaa;
+    cursor: not-allowed;
+}

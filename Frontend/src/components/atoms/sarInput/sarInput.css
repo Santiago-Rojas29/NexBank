@@ -1,0 +1,13 @@
+.sar-input {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.2s;
+}
+.sar-input:focus {
+    border-color: #1a73e8;
+}

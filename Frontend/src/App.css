@@ -1,0 +1,86 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --sar-primary:        #1a73e8;
+  --sar-primary-dark:   #0d47a1;
+  --sar-primary-light:  #e8f0fe;
+  --sar-success:        #27ae60;
+  --sar-success-light:  #e8f5e9;
+  --sar-danger:         #e74c3c;
+  --sar-danger-light:   #fde8e8;
+  --sar-warning:        #f39c12;
+  --sar-warning-light:  #fef9e7;
+  --sar-purple:         #8e44ad;
+  --sar-purple-light:   #f5eef8;
+  --sar-gray-100:       #f8f9fa;
+  --sar-gray-200:       #e9ecef;
+  --sar-gray-300:       #dee2e6;
+  --sar-gray-600:       #6c757d;
+  --sar-gray-800:       #343a40;
+  --sar-white:          #ffffff;
+  --sar-sidebar-width:  260px;
+  --sar-navbar-height:  64px;
+  --sar-radius:         8px;
+  --sar-shadow:         0 2px 12px rgba(0,0,0,0.08);
+  --sar-shadow-md:      0 4px 20px rgba(0,0,0,0.12);
+}
+
+body { font-family: 'Segoe UI', sans-serif; background: var(--sar-gray-100); color: var(--sar-gray-800); }
+
+.sar-pagina { padding: 28px; }
+
+.sar-pagina-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+.sar-pagina-header h2 { font-size: 22px; color: var(--sar-gray-800); }
+
+.sar-grid-tarjetas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.sar-btn-pdf {
+  padding: 9px 18px;
+  background: var(--sar-danger);
+  color: white;
+  border: none;
+  border-radius: var(--sar-radius);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+.sar-btn-pdf:hover { opacity: 0.85; }
+
+.sar-btn-volver {
+  padding: 7px 14px;
+  background: var(--sar-gray-200);
+  color: var(--sar-gray-800);
+  border: none;
+  border-radius: var(--sar-radius);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.sar-btn-volver:hover { background: var(--sar-gray-300); }
+
+/* ─── Estilos para imprimir / exportar PDF ─────────────────────── */
+@media print {
+  .sar-sidebar,
+  .sar-navbar,
+  .sar-btn-pdf { display: none !important; }
+
+  .sar-layout-contenido { margin-left: 0 !important; }
+  .sar-layout-main      { background: white !important; }
+  .sar-pagina           { padding: 16px !important; }
+
+  .sar-tarjeta,
+  .sar-grafica-panel,
+  .sar-tabla-wrapper    { box-shadow: none !important; border: 1px solid #ddd; }
+}

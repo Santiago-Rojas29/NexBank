@@ -1,0 +1,12 @@
+.sar-spinner {
+    width: 22px;
+    height: 22px;
+    border: 3px solid #ccc;
+    border-top-color: #1a73e8;
+    border-radius: 50%;
+    animation: sarGirar 0.7s linear infinite;
+    margin: 0 auto;
+}
+@keyframes sarGirar {
+    to { transform: rotate(360deg); }
+}

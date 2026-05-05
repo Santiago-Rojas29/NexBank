@@ -1,0 +1,27 @@
+.sar-navbar {
+    height: var(--sar-navbar-height);
+    background: var(--sar-white);
+    box-shadow: var(--sar-shadow);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 28px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+.sar-navbar-titulo { font-size: 20px; font-weight: 700; color: var(--sar-primary); }
+.sar-navbar-usuario { display: flex; align-items: center; gap: 14px; }
+.sar-navbar-nombre { font-size: 14px; font-weight: 600; color: var(--sar-gray-800); }
+.sar-navbar-logout {
+    padding: 7px 16px;
+    background: var(--sar-danger-light);
+    color: var(--sar-danger);
+    border: none;
+    border-radius: var(--sar-radius);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.sar-navbar-logout:hover { background: var(--sar-danger); color: white; }

@@ -1,0 +1,75 @@
+.sar-login-page {
+    min-height: 100vh;
+    display: flex;
+}
+
+.sar-login-panel-izq {
+    flex: 1;
+    background: linear-gradient(160deg, #0d47a1 0%, #1a73e8 60%, #1565c0 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 48px;
+    position: relative;
+    overflow: hidden;
+}
+.sar-login-panel-izq::before {
+    content: '';
+    position: absolute;
+    width: 400px; height: 400px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 50%;
+    top: -100px; right: -100px;
+}
+.sar-login-panel-izq::after {
+    content: '';
+    position: absolute;
+    width: 300px; height: 300px;
+    background: rgba(255,255,255,0.04);
+    border-radius: 50%;
+    bottom: -80px; left: -80px;
+}
+
+.sar-login-branding { position: relative; z-index: 1; color: white; max-width: 380px; }
+
+.sar-login-brand-titulo {
+    font-size: 52px;
+    font-weight: 900;
+    letter-spacing: -1px;
+    margin-bottom: 14px;
+    line-height: 1;
+}
+.sar-login-brand-subtitulo {
+    font-size: 18px;
+    opacity: 0.85;
+    line-height: 1.5;
+    margin-bottom: 48px;
+}
+
+.sar-login-features { display: flex; flex-direction: column; gap: 16px; }
+.sar-login-feature {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 15px;
+    opacity: 0.9;
+    background: rgba(255,255,255,0.1);
+    padding: 12px 18px;
+    border-radius: 10px;
+    backdrop-filter: blur(4px);
+}
+.sar-login-feature span:first-child { font-size: 20px; }
+
+.sar-login-panel-der {
+    width: 480px;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: -8px 0 40px rgba(0,0,0,0.1);
+}
+
+@media (max-width: 768px) {
+    .sar-login-panel-izq { display: none; }
+    .sar-login-panel-der { width: 100%; padding: 24px; }
+}

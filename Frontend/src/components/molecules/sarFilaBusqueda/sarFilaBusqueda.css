@@ -1,0 +1,11 @@
+.sar-busqueda {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--sar-white);
+    border: 1px solid var(--sar-gray-300);
+    border-radius: var(--sar-radius);
+    padding: 8px 14px;
+    width: 280px;
+}
+.sar-busqueda-input { border: none; outline: none; font-size: 14px; width: 100%; }

@@ -1,0 +1,23 @@
+.sar-badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+.sar-badge--activo, .sar-badge--confirmado, .sar-badge--pagada, .sar-badge--ingreso {
+    background: var(--sar-success-light); color: var(--sar-success);
+}
+.sar-badge--inactivo, .sar-badge--anulado, .sar-badge--vencida, .sar-badge--egreso {
+    background: var(--sar-danger-light); color: var(--sar-danger);
+}
+.sar-badge--pendiente, .sar-badge--en_mora {
+    background: var(--sar-warning-light); color: var(--sar-warning);
+}
+.sar-badge--admin {
+    background: var(--sar-purple-light); color: var(--sar-purple);
+}
+.sar-badge--cliente, .sar-badge--cobrador, .sar-badge--finalizado, .sar-badge--suspendido {
+    background: var(--sar-primary-light); color: var(--sar-primary);
+}

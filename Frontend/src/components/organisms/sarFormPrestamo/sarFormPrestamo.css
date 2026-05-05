@@ -1,0 +1,10 @@
+.sar-prestamo-resumen {
+    background: var(--sar-primary-light);
+    border-radius: var(--sar-radius);
+    padding: 14px 18px;
+    display: flex;
+    gap: 32px;
+    font-size: 14px;
+    color: var(--sar-primary-dark);
+    margin-bottom: 16px;
+}
